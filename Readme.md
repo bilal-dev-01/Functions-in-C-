@@ -1,6 +1,6 @@
-# C++ Functions Practice
+# C++ Functions 
 
-This repository contains beginner-friendly C++ programs demonstrating the use of functions, character manipulation, ASCII values, and loops.
+This repository contains C++ programs demonstrating the use of functions, character manipulation, ASCII values, and loops.
 
 ## 📚 Concepts Covered
 
