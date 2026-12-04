@@ -1,9 +1,0 @@
-# Ignore nested repository
-/Functions-in-C-/
-
-# Ignore compiled output folders
-**/output/
-
-# Ignore compiled files
-*.o
-*.out
