@@ -2,7 +2,7 @@
 using namespace std;
 
    float FindSimpleInterest(float A,float R,float T){
-    float SimpleInterest= (A*R*T)/1000;
+    float SimpleInterest= (A*R*T)/100;
      return SimpleInterest;
 
    }
